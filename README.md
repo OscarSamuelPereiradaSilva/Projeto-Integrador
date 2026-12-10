@@ -11,7 +11,7 @@ Dados salvos em `dados/*.json` (criados automaticamente).
 | David | `produtos.py`, `cardapios.py` |
 | Gustavo | `avisos.py`, `sugestoes.py`, `main.py`, `README.md`, `.gitignore` |
 
-## Como enviar cada parte (exemplo do Oscar)
+## Como enviar para o Github
 
 ```
 git clone <link-do-repositorio-privado>
